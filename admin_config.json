@@ -1,0 +1,86 @@
+{
+  "adminPassword": "1234",
+  "logoImage": "data:image/png;base64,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하게 되었습니다.\n\n■ 예약 일시: ${dateVal} ${timeVal}\n■ 상담 종류: ${typeLabel}\n\n신청하신 시간에 맞춰 대표 법무사가 친절하게 개별 상담 연락을 드릴 예정입니다.\n\n궁금한 사항은 아래 링크를 통해 카카오톡으로 즉시 질문을 남겨주셔도 신속히 대답해 드립니다.\n카톡 상담방: ${kakaoChannelUrl}`;
+
+          sendSolapiSms(applicantText, body.phone).catch(err => {
+            console.error("[Solapi] Failed to send applicant confirmation SMS:", err);
+          });
+        }
+      }
+
+      res.status(201).json({ success: true, submissionId: newId });
+    } catch (routeErr: any) {
+      console.error("[CRITICAL] Error in POST /api/submissions handler:", routeErr);
+      res.status(500).json({ error: "상담 접수를 처리하는 도중 서버 내부 오류가 발생했습니다: " + (routeErr.message || routeErr) });
+    }
+  });
+
+  // API: Get List of Submissions (Protected)
+  app.get("/api/submissions", verifyAdmin, (req, res) => {
+    const list = readSubmissions();
+    res.json(list);
+  });
+
+  // API: Update Submission Notes/Status (Protected)
+  app.patch("/api/submissions/:id", verifyAdmin, (req, res) => {
+    const { id } = req.params;
+    const { status, counselorNotes } = req.body;
+
+    const list = readSubmissions();
+    const index = list.findIndex(sub => sub.id === id);
+
+    if (index === -1) {
+      res.status(404).json({ error: "해당 제출물 정보를 찾을 수 없습니다." });
+      return;
+    }
+
+    const updated = {
+      ...list[index],
+      ...(status !== undefined && { status }),
+      ...(counselorNotes !== undefined && { counselorNotes }),
+      updatedAt: new Date().toISOString()
+    };
+
+    list[index] = updated;
+    writeSubmissions(list);
+
+    res.json({ success: true, data: updated });
+  });
+
+  // API: Delete Submission (Protected)
+  app.delete("/api/submissions/:id", verifyAdmin, (req, res) => {
+    const { id } = req.params;
+    const list = readSubmissions();
+    const filtered = list.filter(sub => sub.id !== id);
+
+    if (list.length === filtered.length) {
+      res.status(404).json({ error: "해당 제출물 정보를 찾을 수 없습니다." });
+      return;
+    }
+
+    writeSubmissions(filtered);
+    res.json({ success: true, message: "접수 내역이 안전하게 영구 삭제되었습니다." });
+  });
+
+  // Use Vite middleware for development
+  if (process.env.NODE_ENV !== "production") {
+    const vite = await createViteServer({
+      server: { middlewareMode: true },
+      appType: "spa",
+    });
+    app.use(vite.middlewares);
+  } else {
+    const distPath = path.join(process.cwd(), "dist");
+    app.use(express.static(distPath));
+    app.get("*", (req, res) => {
+      res.sendFile(path.join(distPath, "index.html"));
+    });
+  }
+
+  // Bind to 0.0.0.0 and port 3000
+  app.listen(PORT, "0.0.0.0", () => {
+    console.log(`[Server] Real-time Full-Stack Server listening on http://0.0.0.0:${PORT}`);
+  });
+}
+
+startServer();
